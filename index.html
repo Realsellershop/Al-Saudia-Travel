@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Saudia Travel | Umrah, Flights, Insurance & Visa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: { 950: '#0B132B', 900: '#111D4A', 800: '#17296B', 700: '#1E368A' },
+                        burgundy: { 600: '#9B1D4E', 500: '#C8235D', 100: '#FCE7EF', 50: '#FDF2F6' },
+                        gold: { 500: '#D4AF37', 400: '#E5C158', 100: '#F3E5AB' }
+                    },
+                    boxShadow: {
+                        'rose-glow': '0 20px 50px -12px rgba(155, 29, 78, 0.18)',
+                        'card-soft': '0 10px 30px -5px rgba(11, 19, 43, 0.07)',
+                        'whatsapp': '0 10px 25px -5px rgba(37, 211, 102, 0.45)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; color: #1E293B; overflow-x: hidden; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .hero-overlay { background: linear-gradient(180deg, rgba(11, 19, 43, 0.84) 0%, rgba(17, 29, 74, 0.78) 60%, rgba(11, 19, 43, 0.95) 100%); }
+        .tab-active { border-color: #9B1D4E; color: #9B1D4E; background-color: #FDF2F6; box-shadow: 0 4px 14px 0 rgba(155, 29, 78, 0.18); }
+        .glass-nav { background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(12px); }
+        .portal-tab-active { background-color: #0e4d2c; color: #ffffff; border-bottom: 3px solid #D4AF37; }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            70% { transform: scale(1.25); opacity: 0; }
+            100% { transform: scale(1.25); opacity: 0; }
+        }
+        @keyframes slow-zoom {
+            0% { transform: scale(1.02); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1.02); }
+        }
+        .hero-bg-animate { animation: slow-zoom 22s ease-in-out infinite; }
+        .whatsapp-pulse::before {
+            content: ''; position: absolute; inset: -4px; border-radius: 9999px;
+            background: #25D366; z-index: -1; animation: pulse-ring 2s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-burgundy-500 selection:text-white">
+
+    <!-- 1. TOP NAVIGATION BAR -->
+    <header class="sticky top-0 z-50 glass-nav border-b border-slate-200/80 shadow-sm">
+        <div class="bg-navy-950 text-white text-xs py-1.5 px-4">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2 font-medium tracking-wide text-gold-400">
+                    <i class="fa-solid fa-certificate text-xs"></i>
+                    <span>35 Years of Trusted Travel · IATA · PIA PSA · MOFA Certified</span>
+                </div>
+                <div class="hidden sm:flex items-center gap-4 text-slate-300">
+                    <span><i class="fa-solid fa-clock text-gold-400 mr-1"></i> 24/7 Pilgrim Assistance</span>
+                    <span>•</span>
+                    <a href="tel:03469338630" class="hover:text-white transition"><i class="fa-solid fa-phone text-gold-400 mr-1"></i> 03469338630</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+            <a href="#" onclick="showMainSite()" class="flex items-center gap-3 group">
+                <img src="logo.jpg" onerror="this.src='https://placehold.co/140x48/0B132B/D4AF37?text=AL+SAUDIA+TRAVEL'" alt="Al Saudia Travel Logo" class="h-11 sm:h-12 w-auto rounded-xl object-contain bg-white p-1 border border-slate-200 shadow-sm">
+                <div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-navy-900">AL SAUDIA TRAVEL</span>
+                    </div>
+                    <p class="text-[10px] sm:text-xs font-semibold tracking-wider text-burgundy-600 uppercase">Where Dreams Take Flight</p>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-700">
+                <a href="#flights" onclick="showMainSite()" class="hover:text-burgundy-600 transition">Home</a>
+                <a href="#flights" onclick="showMainSite()" class="hover:text-burgundy-600 transition">Flights</a>
+                <a href="#visas" onclick="showMainSite()" class="hover:text-burgundy-600 transition">Visa</a>
+                <button onclick="openUmrahPortal('packages')" class="hover:text-burgundy-600 transition">Umrah</button>
+                <a href="#insurance-banner" onclick="showMainSite()" class="hover:text-burgundy-600 transition">Insurance</a>
+                <a href="#founder" onclick="showMainSite()" class="hover:text-burgundy-600 transition">About</a>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-2.5">
+                <button window.open('AL-Saudia-Umrah.html', '_blank', 'noopener') class="hidden md:inline-flex items-center gap-1.5 bg-amber-50 hover:bg-amber-100 text-navy-900 border border-amber-300 text-xs font-bold px-3.5 py-2.5 rounded-full transition">
+                    <i class="fa-solid fa-kaaba text-emerald-700"></i>
+                    <span>Get Umrah Quotation</span>
+                </button>
+                <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe booking ki maloomat chahiye.')" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2.5 rounded-full shadow-sm transition transform active:scale-95">
+                    <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                    <span class="hidden sm:inline">WhatsApp</span>
+                </button>
+                <a href="tel:03469338630" class="hidden xl:inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy-900 text-sm font-semibold px-4 py-2.5 rounded-full transition">
+                    <i class="fa-solid fa-phone-volume text-burgundy-600"></i>
+                    <span>Call</span>
+                </a>
+                <button onclick="openModal('b2bModal')" class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2.5 rounded-full shadow-md border border-gold-500/30 transition transform active:scale-95">
+                    <i class="fa-solid fa-user-shield text-gold-400"></i>
+                    <span>B2B Login</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- DEDICATED PORTAL VIEW: GET UMRAH QUOTATION / COMPLETE UMRAH PACKAGES / GROUP TICKETS -->
+    <section id="umrahPortalSection" class="hidden py-8 sm:py-12 bg-slate-100 min-h-[75vh]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+                <button onclick="showMainSite()" class="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-navy-900 border border-slate-300 text-xs sm:text-sm font-bold px-4 py-2 rounded-full shadow-sm transition">
+                    <i class="fa-solid fa-arrow-left"></i> Back to Main Website
+                </button>
+                <span class="text-xs font-bold text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full">
+                    Al Saudia Travel · WhatsApp &amp; Call: 03469338630
+                </span>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-card-soft border border-slate-200 overflow-hidden mb-6">
+                <div class="grid grid-cols-1 sm:grid-cols-3 text-center">
+                    <button id="portalTabQuotation" onclick="switchPortalTab('quotation')" class="portal-tab-active py-4 px-5 font-heading font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 transition border-b sm:border-b-0 sm:border-r border-slate-200">
+                        <i class="fa-solid fa-calculator"></i> Get Umrah Quotation
+                    </button>
+                    <button id="portalTabPackages" onclick="switchPortalTab('packages')" class="py-4 px-5 font-heading font-extrabold text-sm sm:text-base text-slate-700 hover:bg-slate-50 flex items-center justify-center gap-2 transition border-b sm:border-b-0 sm:border-r border-slate-200">
+                        <i class="fa-solid fa-kaaba"></i> Complete Umrah Packages
+                    </button>
+                    <button id="portalTabGroup" onclick="switchPortalTab('group')" class="py-4 px-5 font-heading font-extrabold text-sm sm:text-base text-slate-700 hover:bg-slate-50 flex items-center justify-center gap-2 transition">
+                        <i class="fa-solid fa-plane-departure"></i> Group Tickets
+                    </button>
+                </div>
+            </div>
+
+            <!-- TAB 1: GET UMRAH QUOTATION -->
+            <div id="portalViewQuotation" class="bg-white rounded-3xl p-6 sm:p-8 shadow-card-soft border border-slate-200">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-7 space-y-5">
+                        <p class="text-xs font-bold italic text-emerald-700">Assalam-o-Alaikum</p>
+                        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight">
+                            Plan your family's Umrah and see the full price in rupees
+                        </h2>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Choose your dates and hotels in Makkah and Madinah. We add the visa, ziyarat and transport and show you one total in PKR. When you're ready, send it to us on WhatsApp and someone from our team will reply.
+                        </p>
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-700">
+                            <span class="bg-slate-100 px-3 py-1.5 rounded-full">✓ Saudi e-visa handled</span>
+                            <span class="bg-slate-100 px-3 py-1.5 rounded-full">✓ Makkah &amp; Madinah hotels</span>
+                            <span class="bg-slate-100 px-3 py-1.5 rounded-full">✓ One price in PKR</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <button type="button" onclick="setPortalPreset(4, 3)" class="px-3.5 py-2 rounded-xl border border-slate-200 hover:border-emerald-700 text-xs font-bold text-navy-900">7 Nights</button>
+                            <button type="button" onclick="setPortalPreset(8, 7)" class="px-3.5 py-2 rounded-xl border border-emerald-700 bg-emerald-50 text-xs font-bold text-emerald-800">15 Nights</button>
+                            <button type="button" onclick="setPortalPreset(10, 10)" class="px-3.5 py-2 rounded-xl border border-slate-200 hover:border-emerald-700 text-xs font-bold text-navy-900">20 Nights</button>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Departure Date</label>
+                                <input type="date" id="pDepartDate" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-semibold text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Return Date</label>
+                                <input type="date" id="pReturnDate" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-semibold text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Makkah Nights</label>
+                                <input type="number" id="pMakkahNights" value="8" min="1" max="30" oninput="calculatePortalQuote()" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-bold text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Madinah Nights</label>
+                                <input type="number" id="pMadinahNights" value="7" min="1" max="30" oninput="calculatePortalQuote()" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-bold text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Makkah Hotel</label>
+                                <select id="pMakkahHotel" onchange="calculatePortalQuote()" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-semibold text-sm bg-white">
+                                    <option value="Fairmont Makkah Clock Royal Tower">Fairmont Makkah Clock Royal Tower</option>
+                                    <option value="Swissôtel Al Maqam Makkah">Swissôtel Al Maqam Makkah</option>
+                                    <option value="Pullman ZamZam Makkah">Pullman ZamZam Makkah</option>
+                                    <option value="Conrad Makkah">Conrad Makkah</option>
+                                    <option value="Hilton Suites Makkah">Hilton Suites Makkah</option>
+                                    <option value="Hyatt Regency Makkah">Hyatt Regency Makkah</option>
+                                    <option value="Mövenpick Hotel & Residence Hajar">Mövenpick Hotel &amp; Residence Hajar</option>
+                                    <option value="Jabal Omar Marriott Makkah">Jabal Omar Marriott Makkah</option>
+                                    <option value="Anjum Hotel Makkah">Anjum Hotel Makkah</option>
+                                    <option value="Address Jabal Omar Makkah">Address Jabal Omar Makkah</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Madinah Hotel</label>
+                                <select id="pMadinahHotel" onchange="calculatePortalQuote()" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-semibold text-sm bg-white">
+                                    <option value="Anwar Al Madinah Mövenpick">Anwar Al Madinah Mövenpick</option>
+                                    <option value="Pullman ZamZam Madina">Pullman ZamZam Madina</option>
+                                    <option value="Dar Al Taqwa Hotel">Dar Al Taqwa Hotel</option>
+                                    <option value="The Oberoi Madina">The Oberoi Madina</option>
+                                    <option value="Shaza Al Madina">Shaza Al Madina</option>
+                                    <option value="Hilton Madinah">Hilton Madinah</option>
+                                    <option value="Crowne Plaza Madinah">Crowne Plaza Madinah</option>
+                                    <option value="Frontel Al Harithia">Frontel Al Harithia</option>
+                                    <option value="Dallah Taibah Hotel">Dallah Taibah Hotel</option>
+                                    <option value="Millennium Al Aqeeq Madinah">Millennium Al Aqeeq Madinah</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Room Sharing</label>
+                                <select id="pSharing" onchange="calculatePortalQuote()" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-semibold text-sm bg-white">
+                                    <option value="quad" selected>4 people sharing a Quad room</option>
+                                    <option value="triple">3 people sharing a Triple room</option>
+                                    <option value="double">2 people sharing a Double room</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-navy-900 mb-1">Number of Travellers</label>
+                                <input type="number" id="pTravellers" value="4" min="1" max="50" oninput="calculatePortalQuote()" class="w-full px-4 py-3 rounded-xl border border-slate-200 font-bold text-sm">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-emerald-50/70 border border-emerald-200 rounded-3xl p-6 space-y-4">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-800">EXAMPLE TRIP</span>
+                        <h3 class="font-heading text-2xl font-extrabold text-navy-900">Makkah &amp; Madinah</h3>
+                        <p id="pTripSub" class="text-xs text-slate-600">15 nights, 4 people sharing a Quad room</p>
+                        <div class="bg-white rounded-2xl p-5 border border-emerald-100 shadow-sm">
+                            <div class="text-xs text-slate-500">Total per person</div>
+                            <div id="pPerPerson" class="font-heading text-3xl font-extrabold text-navy-900 mt-1">PKR 82,156</div>
+                            <div id="pTotalGroup" class="text-xs font-bold text-emerald-700 mt-1">Group Total (4 Pax): PKR 328,624</div>
+                            <p class="text-xs text-slate-500 mt-2">Hotels, visa, ziyarat and transport included.</p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <button onclick="sendPortalQuoteWhatsApp()" class="flex-1 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow flex items-center justify-center gap-2 transition">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Ask us on WhatsApp</span>
+                            </button>
+                            <a href="tel:03469338630" class="bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 transition">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>03469338630</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+<!-- TAB 2: COMPLETE UMRAH PACKAGES (READY-MADE PACKAGES) -->
+            <div id="portalViewPackages" class="hidden bg-white rounded-3xl p-6 sm:p-8 shadow-card-soft border border-slate-200">
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">Ready-made packages</h2>
+                    <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-500 mt-2">
+                        OUR CURRENT UMRAH OFFERS. MESSAGE US ON WHATSAPP TO BOOK ONE.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-rose-glow transition flex flex-col justify-between">
+                        <div>
+                            <div class="bg-[#0e4d2c] text-white p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-amber-300">UMRAH</div>
+                                    <span class="inline-block mt-1 bg-white/15 text-xs font-extrabold px-2.5 py-0.5 rounded-full">14 DAYS</span>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-[10px] text-emerald-100">FROM</div>
+                                    <div class="font-heading text-lg font-extrabold text-amber-300">252,000</div>
+                                </div>
+                            </div>
+                            <div class="p-4 text-xs text-slate-600 space-y-2">
+                                <p class="font-bold text-navy-900">14 DAYS PACKAGE</p>
+                                <p>• Makkah &amp; Madinah Hotel Stay</p>
+                                <p>• Saudi Umrah Visa &amp; Ziyarat</p>
+                                <p>• AC Bus Transport Included</p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-[10px] font-extrabold text-burgundy-600 uppercase">AL SAUDIA TRAVEL</div>
+                            <div class="font-heading font-extrabold text-sm text-navy-900 mt-0.5">ECONOMY UMRAH</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe ECONOMY UMRAH (14 Days - PKR 252,000) book karna hai.')" class="mt-3 w-full py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp"></i> WhatsApp to Book
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-rose-glow transition flex flex-col justify-between">
+                        <div>
+                            <div class="bg-[#0e4d2c] text-white p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-amber-300">UMRAH</div>
+                                    <span class="inline-block mt-1 bg-white/15 text-xs font-extrabold px-2.5 py-0.5 rounded-full">14 DAYS</span>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-[10px] text-emerald-100">FROM</div>
+                                    <div class="font-heading text-lg font-extrabold text-amber-300">249,000</div>
+                                </div>
+                            </div>
+                            <div class="p-4 text-xs text-slate-600 space-y-2">
+                                <p class="font-bold text-navy-900">14 DAYS STANDARD</p>
+                                <p>• Central Area Hotels</p>
+                                <p>• Saudi Umrah Visa &amp; Ziyarat</p>
+                                <p>• Complete Pilgrim Support</p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-[10px] font-extrabold text-burgundy-600 uppercase">AL SAUDIA TRAVEL</div>
+                            <div class="font-heading font-extrabold text-sm text-navy-900 mt-0.5">STANDARD UMRAH</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe STANDARD UMRAH (14 Days - PKR 249,000) book karna hai.')" class="mt-3 w-full py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp"></i> WhatsApp to Book
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-rose-glow transition flex flex-col justify-between">
+                        <div>
+                            <div class="bg-[#0e4d2c] text-white p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-amber-300">UMRAH</div>
+                                    <span class="inline-block mt-1 bg-white/15 text-xs font-extrabold px-2.5 py-0.5 rounded-full">20 DAYS</span>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-[10px] text-emerald-100">FROM</div>
+                                    <div class="font-heading text-lg font-extrabold text-amber-300">260,000</div>
+                                </div>
+                            </div>
+                            <div class="p-4 text-xs text-slate-600 space-y-2">
+                                <p class="font-bold text-navy-900">20 DAYS PREMIUM</p>
+                                <p>• Haram Walking Distance</p>
+                                <p>• Visa, Insurance &amp; Ziyarat</p>
+                                <p>• Comfort Transport</p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-[10px] font-extrabold text-burgundy-600 uppercase">AL SAUDIA TRAVEL</div>
+                            <div class="font-heading font-extrabold text-sm text-navy-900 mt-0.5">PREMIUM UMRAH</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe PREMIUM UMRAH (20 Days - PKR 260,000) book karna hai.')" class="mt-3 w-full py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp"></i> WhatsApp to Book
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-rose-glow transition flex flex-col justify-between">
+                        <div>
+                            <div class="bg-[#0e4d2c] text-white p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-amber-300">SPECIAL OFFER</div>
+                                    <span class="inline-block mt-1 bg-amber-400/20 text-amber-300 text-xs font-extrabold px-2.5 py-0.5 rounded-full">20 DAYS</span>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-[10px] text-emerald-100">FROM</div>
+                                    <div class="font-heading text-lg font-extrabold text-amber-300">255,500</div>
+                                </div>
+                            </div>
+                            <div class="p-4 text-xs text-slate-600 space-y-2">
+                                <p class="font-bold text-navy-900">20 DAYS LUXURY 5★</p>
+                                <p>• 5-Star Haram &amp; Nabawi Hotels</p>
+                                <p>• Fast-Track Visa &amp; Ziyarat</p>
+                                <p>• VIP Assistance</p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-[10px] font-extrabold text-burgundy-600 uppercase">AL SAUDIA TRAVEL</div>
+                            <div class="font-heading font-extrabold text-sm text-navy-900 mt-0.5">LUXURY 5★ UMRAH</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe LUXURY 5★ UMRAH (20 Days - PKR 255,500) book karna hai.')" class="mt-3 w-full py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp"></i> WhatsApp to Book
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-rose-glow transition flex flex-col justify-between">
+                        <div>
+                            <div class="bg-[#0e4d2c] text-white p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-amber-300">SPECIAL OFFER</div>
+                                    <span class="inline-block mt-1 bg-amber-400/20 text-amber-300 text-xs font-extrabold px-2.5 py-0.5 rounded-full">20 DAYS</span>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-[10px] text-emerald-100">FROM</div>
+                                    <div class="font-heading text-lg font-extrabold text-amber-300">254,000</div>
+                                </div>
+                            </div>
+                            <div class="p-4 text-xs text-slate-600 space-y-2">
+                                <p class="font-bold text-navy-900">20 DAYS RAMADAN SPECIAL</p>
+                                <p>• Blessed Ramadan Umrah Offer</p>
+                                <p>• Visa, Hotels &amp; Transport</p>
+                                <p>• Limited Seats</p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="text-[10px] font-extrabold text-burgundy-600 uppercase">AL SAUDIA TRAVEL</div>
+                            <div class="font-heading font-extrabold text-sm text-navy-900 mt-0.5">RAMADAN SPECIAL</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe RAMADAN SPECIAL (20 Days - PKR 254,000) book karna hai.')" class="mt-3 w-full py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp"></i> WhatsApp to Book
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: GROUP TICKETS -->
+            <div id="portalViewGroup" class="hidden bg-white rounded-3xl p-6 sm:p-8 shadow-card-soft border border-slate-200">
+                <div class="text-center max-w-2xl mx-auto mb-6">
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+                        Group <span class="text-amber-600">Flight Tickets</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                        Reserve your seats online — our team confirms every booking personally
+                    </p>
+                    <div class="inline-flex rounded-xl overflow-hidden border border-slate-200 mt-4">
+                        <button type="button" class="bg-[#0e4d2c] text-white text-xs sm:text-sm font-bold px-5 py-2.5">
+                            <i class="fa-solid fa-plane-departure mr-1.5"></i> Book Group Flights
+                        </button>
+                        <button type="button" onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe apni Group Ticket reservation check karni hai.')" class="bg-white hover:bg-slate-50 text-slate-700 text-xs sm:text-sm font-bold px-5 py-2.5">
+                            <i class="fa-solid fa-magnifying-glass mr-1.5"></i> View My Reservation
+                        </button>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-100">
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="filterGroupRoutes('all', this)" class="route-pill bg-slate-900 text-white text-xs font-bold px-4 py-2 rounded-full">All routes</button>
+                        <button onclick="filterGroupRoutes('ISB', this)" class="route-pill bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold px-4 py-2 rounded-full">ISB → JED</button>
+                        <button onclick="filterGroupRoutes('PEW', this)" class="route-pill bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold px-4 py-2 rounded-full">PEW → JED</button>
+                    </div>
+                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full">Lowest fare · 03469338630</span>
+                </div>
+
+                <div class="space-y-4">
+                    <div data-route="ISB" class="group-ticket-card border border-slate-200 rounded-2xl p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+                        <div class="flex-1 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-3">
+                                <div><div class="text-xs font-bold text-slate-500">13 Dec 2026</div><span class="text-xs font-extrabold bg-emerald-50 text-emerald-800 px-2.5 py-0.5 rounded">PK-841</span></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">ISB</div><div class="text-xs text-slate-500">08:00</div></div>
+                                <div class="text-center text-slate-400"><i class="fa-solid fa-plane text-emerald-700"></i></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">JED</div><div class="text-xs text-slate-500">12:00</div></div>
+                                <div class="flex items-center gap-2 text-xs font-bold"><span class="bg-slate-100 px-2.5 py-1 rounded">30+20 KG</span><span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded">Meal: Yes</span></div>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+                                <div><div class="text-xs font-bold text-slate-500">04 Jan 2027</div><span class="text-xs font-extrabold bg-emerald-50 text-emerald-800 px-2.5 py-0.5 rounded">PK-942</span></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">JED</div><div class="text-xs text-slate-500">23:55</div></div>
+                                <div class="text-center text-slate-400"><i class="fa-solid fa-plane text-emerald-700"></i></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">ISB</div><div class="text-xs text-slate-500">07:15</div></div>
+                                <div class="flex items-center gap-2 text-xs font-bold"><span class="bg-slate-100 px-2.5 py-1 rounded">30+20 KG</span><span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded">Meal: Yes</span></div>
+                            </div>
+                        </div>
+                        <div class="lg:w-52 lg:border-l lg:pl-5 border-slate-100 text-center flex flex-col items-center justify-center">
+                            <div class="text-[11px] font-bold uppercase text-slate-400">ADULT</div>
+                            <div class="font-heading text-2xl font-extrabold text-navy-900">178,000</div>
+                            <div class="text-[11px] text-slate-500 mt-0.5">Child 151,000 • Infant 28,000</div>
+                            <div class="text-xs font-bold text-emerald-700 mt-1">37 seats left</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe Group Ticket book karni hai: ISB <-> JED (PK-841 / PK-942) | Adult 178,000.')" class="mt-3 w-full py-2.5 rounded-xl bg-[#0e4d2c] hover:bg-emerald-800 text-white font-bold text-xs transition">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div data-route="ISB" class="group-ticket-card border border-slate-200 rounded-2xl p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+                        <div class="flex-1 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-3">
+                                <div><div class="text-xs font-bold text-slate-500">05 Dec 2026</div><span class="text-xs font-extrabold bg-emerald-50 text-emerald-800 px-2.5 py-0.5 rounded">PF-728</span></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">ISB</div><div class="text-xs text-slate-500">11:05</div></div>
+                                <div class="text-center text-slate-400"><i class="fa-solid fa-plane text-emerald-700"></i></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">JED</div><div class="text-xs text-slate-500">15:20</div></div>
+                                <div class="flex items-center gap-2 text-xs font-bold"><span class="bg-slate-100 px-2.5 py-1 rounded">30 KG</span><span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded">Meal: Yes</span></div>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+                                <div><div class="text-xs font-bold text-slate-500">20 Dec 2026</div><span class="text-xs font-extrabold bg-emerald-50 text-emerald-800 px-2.5 py-0.5 rounded">PF-719</span></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">JED</div><div class="text-xs text-slate-500">02:35</div></div>
+                                <div class="text-center text-slate-400"><i class="fa-solid fa-plane text-emerald-700"></i></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">ISB</div><div class="text-xs text-slate-500">09:45</div></div>
+                                <div class="flex items-center gap-2 text-xs font-bold"><span class="bg-slate-100 px-2.5 py-1 rounded">30 KG</span><span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded">Meal: Yes</span></div>
+                            </div>
+                        </div>
+                        <div class="lg:w-52 lg:border-l lg:pl-5 border-slate-100 text-center flex flex-col items-center justify-center">
+                            <div class="text-[11px] font-bold uppercase text-slate-400">FARE</div>
+                            <div class="font-heading text-lg font-extrabold text-navy-900">On request</div>
+                            <div class="text-xs font-bold text-emerald-700 mt-1">10 seats left</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe Group Ticket rate chahiye: ISB <-> JED (PF-728 / PF-719).')" class="mt-3 w-full py-2.5 rounded-xl bg-[#0e4d2c] hover:bg-emerald-800 text-white font-bold text-xs transition">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div data-route="PEW" class="group-ticket-card border border-slate-200 rounded-2xl p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+                        <div class="flex-1 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-3">
+                                <div><div class="text-xs font-bold text-slate-500">18 Dec 2026</div><span class="text-xs font-extrabold bg-emerald-50 text-emerald-800 px-2.5 py-0.5 rounded">SV-795</span></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">PEW</div><div class="text-xs text-slate-500">01:30</div></div>
+                                <div class="text-center text-slate-400"><i class="fa-solid fa-plane text-emerald-700"></i></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">JED</div><div class="text-xs text-slate-500">05:10</div></div>
+                                <div class="flex items-center gap-2 text-xs font-bold"><span class="bg-slate-100 px-2.5 py-1 rounded">46 KG</span><span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded">Meal: Yes</span></div>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+                                <div><div class="text-xs font-bold text-slate-500">08 Jan 2027</div><span class="text-xs font-extrabold bg-emerald-50 text-emerald-800 px-2.5 py-0.5 rounded">SV-794</span></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">JED</div><div class="text-xs text-slate-500">18:20</div></div>
+                                <div class="text-center text-slate-400"><i class="fa-solid fa-plane text-emerald-700"></i></div>
+                                <div class="text-center"><div class="font-heading text-xl font-extrabold text-navy-900">PEW</div><div class="text-xs text-slate-500">00:45</div></div>
+                                <div class="flex items-center gap-2 text-xs font-bold"><span class="bg-slate-100 px-2.5 py-1 rounded">46 KG</span><span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded">Meal: Yes</span></div>
+                            </div>
+                        </div>
+                        <div class="lg:w-52 lg:border-l lg:pl-5 border-slate-100 text-center flex flex-col items-center justify-center">
+                            <div class="text-[11px] font-bold uppercase text-slate-400">ADULT</div>
+                            <div class="font-heading text-2xl font-extrabold text-navy-900">182,000</div>
+                            <div class="text-[11px] text-slate-500 mt-0.5">Child 155,000 • Infant 29,500</div>
+                            <div class="text-xs font-bold text-emerald-700 mt-1">18 seats left</div>
+                            <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe Group Ticket book karni hai: PEW <-> JED (SV-795 / SV-794) | Adult 182,000.')" class="mt-3 w-full py-2.5 rounded-xl bg-[#0e4d2c] hover:bg-emerald-800 text-white font-bold text-xs transition">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN WEBSITE CONTENT -->
+    <div id="mainSiteContent">
+        <!-- 2. HERO & FLIGHT SEARCH -->
+        <section id="flights" class="relative pt-12 pb-28 sm:pt-16 sm:pb-36 overflow-hidden">
+            <div class="absolute inset-0 z-0 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=2000&q=80"
+                     onerror="this.src='https://placehold.co/1920x900/0B132B/D4AF37?text=Makkah+Masjid+al-Haram'"
+                     alt="Makkah Masjid al-Haram" class="w-full h-full object-cover object-center hero-bg-animate">
+                <div class="absolute inset-0 hero-overlay"></div>
+            </div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up" data-aos-duration="900">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gold-400/40 text-gold-400 text-xs sm:text-sm font-semibold uppercase tracking-widest mb-5">
+                    <i class="fa-solid fa-star-and-crescent"></i>
+                    <span>IATA • PIA PSA • MOFA CERTIFIED</span>
+                </div>
+
+                <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-5">
+                    Your Sacred Journey <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 via-gold-100 to-gold-500">Begins With Trust</span>
+                </h1>
+
+                <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-200 font-normal leading-relaxed mb-8">
+                    Where Dreams Take Flight — Umrah packages, worldwide flights, travel insurance and visa services backed by 35 years of trusted experience.
+                </p>
+
+                <div class="flex flex-wrap items-center justify-center gap-4 mb-10">
+                    <a href="#search-widget" class="inline-flex items-center gap-2.5 bg-gradient-to-r from-burgundy-600 to-burgundy-500 hover:from-burgundy-500 hover:to-burgundy-600 text-white font-semibold px-7 py-3.5 rounded-full shadow-lg shadow-burgundy-600/30 transition transform hover:-translate-y-0.5">
+                        <span>Book Now</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button window.open('AL-Saudia-Umrah.html', '_blank', 'noopener') class="inline-flex items-center gap-2.5 bg-white/15 hover:bg-white/25 backdrop-blur-md text-white border border-white/30 font-semibold px-7 py-3.5 rounded-full transition">
+                        <i class="fa-solid fa-kaaba text-gold-400"></i>
+                        <span>Get Umrah Quotation</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div id="search-widget" class="relative z-20 max-w-5xl mx-auto px-4 sm:px-6 -mt-24 sm:-mt-28" data-aos="fade-up" data-aos-delay="150" data-aos-duration="900">
+            <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-rose-glow border border-slate-100">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                    <div class="flex flex-wrap items-center gap-2 sm:gap-3" role="tablist">
+                        <button type="button" onclick="setTripType('oneway', this)" class="trip-tab tab-active px-5 py-2.5 rounded-full border border-slate-200 text-xs sm:text-sm font-bold transition">One Way</button>
+                        <button type="button" onclick="setTripType('roundtrip', this)" class="trip-tab px-5 py-2.5 rounded-full border border-slate-200 text-slate-700 hover:border-burgundy-500 text-xs sm:text-sm font-bold transition">Round Trip</button>
+                        <button type="button" onclick="setTripType('multicity', this)" class="trip-tab px-5 py-2.5 rounded-full border border-slate-200 text-slate-700 hover:border-burgundy-500 text-xs sm:text-sm font-bold transition">Multi City</button>
+                    </div>
+                    <span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        Live fares updated daily
+                    </span>
+                </div>
+
+                <form id="flightSearchForm" onsubmit="handleFlightSearch(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 items-end">
+                        <div class="lg:col-span-3 relative">
+                            <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">From</label>
+                            <div class="relative">
+                                <i class="fa-solid fa-plane-departure text-burgundy-600 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                                <input type="text" id="fromCity" list="fromAirports" value="ISB - Islamabad" required class="w-full pl-10 pr-4 py-3.5 rounded-2xl border border-slate-200 focus:border-burgundy-500 outline-none text-sm font-semibold text-slate-800">
+                                <datalist id="fromAirports">
+                                    <option value="ISB - Islamabad"><option value="PEW - Peshawar"><option value="LHE - Lahore"><option value="KHI - Karachi">
+                                </datalist>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-3 relative">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider">To</label>
+                                <button type="button" onclick="swapCities()" class="text-xs text-burgundy-600 hover:text-navy-900 font-semibold flex items-center gap-1"><i class="fa-solid fa-right-left"></i> Swap</button>
+                            </div>
+                            <div class="relative">
+                                <i class="fa-solid fa-plane-arrival text-navy-900 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                                <input type="text" id="toCity" list="toAirports" value="JED - Jeddah" required class="w-full pl-10 pr-4 py-3.5 rounded-2xl border border-slate-200 focus:border-burgundy-500 outline-none text-sm font-semibold text-slate-800">
+                                <datalist id="toAirports">
+                                    <option value="JED - Jeddah"><option value="RUH - Riyadh"><option value="DXB - Dubai"><option value="GYD - Baku"><option value="KUL - Kuala Lumpur"><option value="JFK - New York">
+                                </datalist>
+                            </div>
+                        </div>
+
+                        <div id="departCol" class="lg:col-span-3">
+                            <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Depart</label>
+                            <input type="date" id="departDate" required class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 focus:border-burgundy-500 outline-none text-sm font-semibold text-slate-800">
+                        </div>
+
+                        <div id="returnCol" class="lg:col-span-2 hidden">
+                            <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Return</label>
+                            <input type="date" id="returnDate" class="w-full px-3 py-3.5 rounded-2xl border border-slate-200 focus:border-burgundy-500 outline-none text-sm font-semibold text-slate-800">
+                        </div>
+
+                        <div id="passengerCol" class="lg:col-span-3">
+                            <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Passengers</label>
+                            <select id="passengersSelect" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 focus:border-burgundy-500 outline-none text-sm font-semibold text-slate-800 bg-white">
+                                <option value="1 Traveller, Economy">1 Traveller, Economy</option>
+                                <option value="Adults 12+ (1), Economy">Adults 12+ (1), Economy</option>
+                                <option value="2 Adults, Economy">2 Adults, Economy</option>
+                                <option value="Family (2 Adults + 2 Children), Economy">Family (2 Adults + 2 Children), Economy</option>
+                                <option value="1 Traveller, Business Class">1 Traveller, Business Class</option>
+                                <option value="1 Traveller, First Class">1 Traveller, First Class</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-navy-900 via-navy-800 to-burgundy-600 hover:from-burgundy-600 hover:to-navy-900 text-white font-bold text-base tracking-wide shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <span>Search Live Flights</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+<!-- 3. FEATURED & NEWLY LAUNCHED AIRLINES -->
+        <section id="airlines" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-aos="fade-up">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-500/20 text-burgundy-600 text-xs font-extrabold uppercase tracking-wider mb-2">
+                        <i class="fa-solid fa-bolt"></i> NEW LAUNCH &amp; PARTNER CARRIERS
+                    </div>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-navy-900">Featured &amp; Newly Launched Airlines</h2>
+                </div>
+                <div class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-600 bg-white px-4 py-2 rounded-full border border-slate-200 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Live fares updated daily</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div onclick="quickAirlineSearch('RUH - Riyadh')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group relative">
+                    <span class="absolute top-3 right-3 text-[10px] font-extrabold bg-burgundy-600 text-white px-2 py-0.5 rounded-full">NEW LAUNCH</span>
+                    <div class="w-12 h-12 rounded-xl bg-purple-950 text-white flex items-center justify-center font-heading font-extrabold text-lg mb-4">RX</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">Riyadh Air</h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Riyadh · KSA</p>
+                </div>
+                <div onclick="quickAirlineSearch('JED - Jeddah')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-900 text-gold-400 flex items-center justify-center font-heading font-extrabold text-lg mb-4">SV</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">Saudia</h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Jeddah · Riyadh</p>
+                </div>
+                <div onclick="quickAirlineSearch('JED - Jeddah')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-teal-500 text-white flex items-center justify-center font-heading font-extrabold text-lg mb-4">XY</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">flynas <span class="text-xs font-normal text-slate-400">طيران ناس</span></h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Low-cost · KSA</p>
+                </div>
+                <div onclick="quickAirlineSearch('DXB - Dubai')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-red-600 text-white flex items-center justify-center font-heading font-extrabold text-lg mb-4">EK</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">Emirates</h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Dubai · UAE</p>
+                </div>
+                <div onclick="quickAirlineSearch('DOH - Doha')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-fuchsia-950 text-white flex items-center justify-center font-heading font-extrabold text-lg mb-4">QR</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">Qatar Airways</h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Doha · Qatar</p>
+                </div>
+                <div onclick="quickAirlineSearch('JED - Jeddah')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-950 text-gold-400 flex items-center justify-center font-heading font-extrabold text-lg mb-4">EY</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">Etihad</h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Abu Dhabi · UAE</p>
+                </div>
+                <div onclick="quickAirlineSearch('JED - Jeddah')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-red-700 text-white flex items-center justify-center font-heading font-extrabold text-lg mb-4">TK</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">Turkish Airlines</h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Istanbul · Turkey</p>
+                </div>
+                <div onclick="quickAirlineSearch('JED - Jeddah')" class="cursor-pointer bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft hover:shadow-rose-glow hover:-translate-y-1.5 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-green-800 text-gold-400 flex items-center justify-center font-heading font-extrabold text-lg mb-4">PK</div>
+                    <h3 class="font-heading font-bold text-navy-900 text-base sm:text-lg">PIA</h3>
+                    <p class="text-xs text-slate-500 font-medium mt-0.5">Pakistan · PSA</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. UMRAH & HAJJ HOTELS -->
+        <section id="umrah-hotels" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-10" data-aos="fade-up">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-600 bg-burgundy-50 px-3.5 py-1.5 rounded-full">UMRAH &amp; HAJJ HOTELS</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3">Stay Steps Away From the Haramain</h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2">Our handpicked 5-star hotels in Makkah &amp; Madinah — premium comfort, walking distance to the Haram.</p>
+                    <div class="inline-flex p-1.5 bg-slate-100 rounded-full mt-6 border border-slate-200">
+                        <button id="tabMakkah" onclick="switchHotelCity('makkah')" class="px-6 py-2.5 rounded-full text-sm font-bold bg-navy-900 text-white shadow-sm transition">Makkah Hotels (10 FEATURED)</button>
+                        <button id="tabMadinah" onclick="switchHotelCity('madinah')" class="px-6 py-2.5 rounded-full text-sm font-bold text-slate-700 hover:text-navy-900 transition">Madinah Hotels (10 FEATURED)</button>
+                    </div>
+                </div>
+
+                <div id="hotelsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" data-aos="fade-up" data-aos-delay="100"></div>
+
+                <div class="mt-12 text-center flex flex-wrap items-center justify-center gap-4">
+                    <button window.open('AL-Saudia-Umrah.html', '_blank', 'noopener') class="inline-flex items-center gap-3 bg-gradient-to-r from-navy-900 to-navy-800 hover:from-burgundy-600 hover:to-burgundy-500 text-white font-bold text-base px-8 py-4 rounded-2xl shadow-lg transition">
+                        <i class="fa-solid fa-calculator text-gold-400"></i>
+                        <span>Get Umrah Quotation</span>
+                    </button>
+                    <button onclick="openUmrahPortal('packages')" class="inline-flex items-center gap-2.5 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-lg transition">
+                        <i class="fa-solid fa-kaaba"></i>
+                        <span>Complete Umrah Packages</span>
+                    </button>
+                    <button onclick="openUmrahPortal('group')" class="inline-flex items-center gap-2.5 bg-slate-900 hover:bg-slate-800 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-lg transition">
+                        <i class="fa-solid fa-plane-departure"></i>
+                        <span>Group Tickets</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. VISA SERVICES & TRAVEL INSURANCE -->
+        <section id="visas" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-aos="fade-up">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-600 bg-burgundy-50 px-3.5 py-1.5 rounded-full">VISA SERVICES</span>
+                    <h2 class="font-heading text-3xl font-extrabold text-navy-900 mt-3">Worldwide Visa Assistance</h2>
+                </div>
+                <p class="text-sm text-slate-600 max-w-md">Hassle-free visa applications for popular destinations · Contact for current rates.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">MY · Malaysia</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · eVisa available</p></div>
+                    <button onclick="openVisaModal('Malaysia (MY)', 'Tourist Visa · eVisa available')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">TH · Thailand</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · eVisa available</p></div>
+                    <button onclick="openVisaModal('Thailand (TH)', 'Tourist Visa · eVisa available')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">ID · Indonesia</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · Visa on Arrival</p></div>
+                    <button onclick="openVisaModal('Indonesia (ID)', 'Tourist Visa · Visa on Arrival')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">LK · Sri Lanka</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · ETA available</p></div>
+                    <button onclick="openVisaModal('Sri Lanka (LK)', 'Tourist Visa · ETA available')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">MV · Maldives</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · Visa on Arrival</p></div>
+                    <button onclick="openVisaModal('Maldives (MV)', 'Tourist Visa · Visa on Arrival')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">SG · Singapore</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · eVisa available</p></div>
+                    <button onclick="openVisaModal('Singapore (SG)', 'Tourist Visa · eVisa available')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">UZ · Uzbekistan</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · eVisa available</p></div>
+                    <button onclick="openVisaModal('Uzbekistan (UZ)', 'Tourist Visa · eVisa available')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">TJ · Tajikistan</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · eVisa available</p></div>
+                    <button onclick="openVisaModal('Tajikistan (TJ)', 'Tourist Visa · eVisa available')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">NP · Nepal</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · Visa on Arrival</p></div>
+                    <button onclick="openVisaModal('Nepal (NP)', 'Tourist Visa · Visa on Arrival')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-card-soft flex flex-col justify-between">
+                    <div><div class="text-xs font-extrabold text-navy-900">AZ · Azerbaijan</div><p class="text-xs text-slate-500 mt-1">Tourist Visa · eVisa available</p></div>
+                    <button onclick="openVisaModal('Azerbaijan (AZ)', 'Tourist Visa · eVisa available')" class="mt-4 w-full py-2 rounded-xl bg-burgundy-50 hover:bg-burgundy-600 text-burgundy-600 hover:text-white font-bold text-xs transition">Get Rates</button>
+                </div>
+            </div>
+
+            <div id="insurance-banner" data-aos="fade-up" class="mt-10 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-card-soft">
+                <div class="mb-6">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-600">TRAVEL INSURANCE</span>
+                    <h3 class="font-heading text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Worldwide Travel Insurance</h3>
+                    <p class="text-sm text-slate-600 mt-1">Complete protection for your travels — medical, baggage, trip cancellation.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+                        <div><div class="text-xs font-bold text-burgundy-600">Europe Travel · 30,000 EUR</div><h4 class="font-heading font-extrabold text-navy-900 text-lg mt-1">Schengen Insurance</h4><p class="text-xs text-slate-600 mt-1">For Europe travel · 30,000 EUR medical coverage · Visa approved.</p></div>
+                        <button onclick="openVisaModal('Schengen Insurance', 'For Europe travel · 30,000 EUR medical coverage · Visa approved')" class="mt-4 w-full py-2.5 rounded-xl bg-navy-900 text-white font-bold text-xs hover:bg-navy-800 transition">Get Quote</button>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+                        <div><div class="text-xs font-bold text-burgundy-600">Global Coverage · Any Country</div><h4 class="font-heading font-extrabold text-navy-900 text-lg mt-1">Worldwide Cover</h4><p class="text-xs text-slate-600 mt-1">Global coverage · Medical, baggage &amp; trip cancellation.</p></div>
+                        <button onclick="openVisaModal('Worldwide Cover', 'Global coverage · Medical, baggage & trip cancellation')" class="mt-4 w-full py-2.5 rounded-xl bg-navy-900 text-white font-bold text-xs hover:bg-navy-800 transition">Get Quote</button>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+                        <div><div class="text-xs font-bold text-burgundy-600">Saudi Arabia · Pilgrim Cover</div><h4 class="font-heading font-extrabold text-navy-900 text-lg mt-1">Umrah Insurance</h4><p class="text-xs text-slate-600 mt-1">Designed for pilgrims · Saudi Arabia medical coverage.</p></div>
+                        <button onclick="openVisaModal('Umrah Insurance', 'Designed for pilgrims · Saudi Arabia medical coverage')" class="mt-4 w-full py-2.5 rounded-xl bg-navy-900 text-white font-bold text-xs hover:bg-navy-800 transition">Get Quote</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- 6. WHY CHOOSE US -->
+        <section id="stats-section" class="py-14 sm:py-20 bg-slate-50 border-t border-slate-200/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12" data-aos="fade-up">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-600">WHY CHOOSE US</span>
+                    <h2 class="font-heading text-3xl font-extrabold text-navy-900 mt-2">Pakistan's Trusted Travel Partner</h2>
+                    <p class="text-sm text-slate-600 mt-1">35 years of excellence behind every booking</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                    <div class="bg-white rounded-3xl p-8 text-center border border-slate-100 shadow-card-soft hover:shadow-rose-glow transition">
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-burgundy-50 text-burgundy-600 shadow-sm flex items-center justify-center text-2xl mb-4"><i class="fa-solid fa-tags"></i></div>
+                        <h3 class="font-heading text-xl font-extrabold text-navy-900">Best Rates</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Direct contracts with hotels and airlines</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 text-center border border-slate-100 shadow-card-soft hover:shadow-rose-glow transition">
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-burgundy-50 text-burgundy-600 shadow-sm flex items-center justify-center text-2xl mb-4"><i class="fa-solid fa-headset"></i></div>
+                        <h3 class="font-heading text-xl font-extrabold text-navy-900">24/7 Support</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Personalized assistance any time of day</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 text-center border border-slate-100 shadow-card-soft hover:shadow-rose-glow transition">
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-burgundy-50 text-burgundy-600 shadow-sm flex items-center justify-center text-2xl mb-4"><i class="fa-solid fa-users"></i></div>
+                        <div class="font-heading text-2xl font-extrabold text-burgundy-600 mb-1"><span class="counter" data-target="5000">0</span>+</div>
+                        <h3 class="font-heading text-xl font-extrabold text-navy-900">5,000+ Happy Clients</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Trusted by thousands of satisfied pilgrims</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. ABOUT THE FOUNDER (CEO: SAJJAD ALI) -->
+        <section id="founder" class="py-16 sm:py-24 bg-white border-t border-slate-200/70">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10" data-aos="fade-up">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-600 bg-burgundy-50 px-3.5 py-1.5 rounded-full">ABOUT THE FOUNDER</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3">Meet Our Visionary Leader</h2>
+                    <p class="text-sm text-slate-600 mt-1">Three and a half decades of building trust, one journey at a time</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-slate-50 to-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-slate-200/80 shadow-card-soft">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                        <div class="lg:col-span-5 space-y-3">
+                            <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-navy-900 aspect-[4/4]">
+                                <img id="ceoPortraitImg" src="ceo.jpg" onerror="this.src='https://placehold.co/600x600/0B132B/D4AF37?text=Sajjad+Ali+-+CEO'" alt="Sajjad Ali - Founder & CEO" class="w-full h-full object-cover object-top">
+                                <div class="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md px-4 py-2 rounded-full shadow-md flex items-center gap-2">
+                                    <i class="fa-solid fa-crown text-gold-500"></i>
+                                    <span class="text-xs font-extrabold text-navy-900">Founder &amp; CEO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-7 space-y-5">
+                            <div class="text-xs font-bold uppercase tracking-wider text-burgundy-600">CHAIRMAN &amp; CEO</div>
+                            <div>
+                                <h3 class="font-heading text-2xl sm:text-3xl font-extrabold text-navy-900">Sajjad Ali</h3>
+                                <p class="text-sm font-semibold text-gold-600 mt-1">Founder &amp; CEO — Al Saudia Travel · Where Dreams Take Flight</p>
+                            </div>
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Mr. <strong>Sajjad Ali</strong> is the visionary Founder and Chief Executive Officer of <strong>Al Saudia Travel</strong> — a name synonymous with trust, excellence, and integrity in Pakistan's travel industry for over three and a half decades.
+                            </p>
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Under his leadership, the company has earned IATA Accreditation, PIA Passenger Sales Agency (PSA) status, and recognition as a Saudi MOFA-approved Umrah operator, proudly serving over 5,000+ pilgrims and travelers with honest pricing, premium-quality hotel arrangements, and personalized 24/7 customer support.
+                            </p>
+                            <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center gap-3">
+                                <button onclick="openWhatsApp('Assalam-o-Alaikum Sajjad Ali (CEO Al Saudia Travel)!')" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-xl shadow-sm transition">
+                                    <i class="fa-brands fa-whatsapp text-base"></i>
+                                    <span>03469338630 WhatsApp Chat</span>
+                                </button>
+                                <a href="mailto:info@alsaudiatravel.com" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy-900 text-xs sm:text-sm font-bold px-5 py-3 rounded-xl transition">
+                                    <i class="fa-solid fa-envelope text-burgundy-600"></i>
+                                    <span>info@alsaudiatravel.com</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. READY TO BEGIN CTA & FOOTER -->
+        <section class="bg-gradient-to-r from-navy-950 via-navy-900 to-burgundy-600 py-14 sm:py-16 text-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center" data-aos="zoom-in">
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold">Ready to Begin Your Sacred Journey?</h2>
+                <p class="text-slate-200 text-base sm:text-lg mt-2.5">Get a personalized quote within 30 minutes · Where dreams take flight.</p>
+                <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+                    <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe 30-minute quote chahiye.')" class="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold px-7 py-4 rounded-2xl shadow-lg transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>WhatsApp Now</span>
+                    </button>
+                    <a href="tel:03469338630" class="inline-flex items-center gap-2.5 bg-white text-navy-900 hover:bg-slate-100 font-bold px-7 py-4 rounded-2xl shadow-lg transition">
+                        <i class="fa-solid fa-phone text-burgundy-600"></i>
+                        <span>Call Now</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer id="footer-contact" class="bg-navy-950 text-slate-300 pt-14 pb-8 border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <img src="logo.jpg" onerror="this.src='https://placehold.co/120x45/0B132B/D4AF37?text=AL+SAUDIA'" alt="Al Saudia Travel" class="h-10 w-auto rounded-lg bg-white p-1">
+                            <div>
+                                <span class="font-heading font-extrabold text-lg text-white block leading-none">AL SAUDIA TRAVEL</span>
+                                <span class="text-[10px] font-bold tracking-widest text-gold-400 uppercase">Where Dreams Take Flight</span>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Pakistan's trusted travel partner for Umrah packages, worldwide flights, travel insurance and visa services. 35+ years of excellence.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-white text-base mb-4">Services</h4>
+                        <ul class="space-y-2.5 text-sm">
+                            <li><a href="#flights" class="hover:text-gold-400 transition">Air Tickets</a></li>
+                            <li><a href="#visas" class="hover:text-gold-400 transition">Visa Services</a></li>
+                            <li><button onclick="openUmrahPortal('packages')" class="hover:text-gold-400 transition">Umrah Packages</button></li>
+                            <li><a href="#insurance-banner" class="hover:text-gold-400 transition">Travel Insurance</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-white text-base mb-4">Company</h4>
+                        <ul class="space-y-2.5 text-sm">
+                            <li><a href="#founder" class="hover:text-gold-400 transition">About Us</a></li>
+                            <li><a href="#footer-contact" class="hover:text-gold-400 transition">Contact Us</a></li>
+                            <li><button onclick="openModal('b2bModal')" class="hover:text-gold-400 transition">B2B Portal</button></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-white text-base mb-4">Contact Us</h4>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-phone text-gold-400 mt-1"></i><a href="tel:03469338630" class="hover:text-white">03469338630</a></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-brands fa-whatsapp text-[#25D366] text-base mt-0.5"></i><button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel!')" class="hover:text-white underline">WhatsApp Chat (03469338630)</button></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-envelope text-gold-400 mt-1"></i><span>info@alsaudiatravel.com</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-globe text-gold-400 mt-1"></i><span>alsaudiatravel.com</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                    <p>© 2026 Al Saudia Travel All Rights Reserved</p>
+                    <p class="font-semibold text-gold-400">IATA • PIA PSA • MOFA Certified</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe booking ke baare mein maloomat chahiye.')" aria-label="WhatsApp Quick Chat" class="whatsapp-pulse fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-whatsapp flex items-center justify-center text-3xl transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <!-- MODALS -->
+    <div id="flightResultsModal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closeModal('flightResultsModal')" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-700"><i class="fa-solid fa-xmark"></i></button>
+            <div class="mb-6">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-burgundy-600 bg-burgundy-50 px-3 py-1 rounded-full">LIVE FARES</span>
+                <h3 id="flightSearchSummary" class="font-heading text-2xl font-extrabold text-navy-900 mt-2">ISB → JED Flights</h3>
+                <p id="flightSearchMeta" class="text-xs sm:text-sm text-slate-500 mt-1">1 Traveller, Economy</p>
+            </div>
+            <div id="flightResultsList" class="space-y-4"></div>
+        </div>
+    </div>
+
+    <div id="visaRateModal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative text-center">
+            <button onclick="closeModal('visaRateModal')" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-700"><i class="fa-solid fa-xmark"></i></button>
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-burgundy-50 text-burgundy-600 flex items-center justify-center text-2xl mb-4"><i class="fa-solid fa-passport"></i></div>
+            <h3 id="visaModalTitle" class="font-heading text-2xl font-extrabold text-navy-900">Visa Rate</h3>
+            <p id="visaModalDesc" class="text-xs sm:text-sm text-slate-600 mt-1"></p>
+            <div class="my-5 bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-2">
+                <div class="flex justify-between text-sm"><span class="text-slate-500">Rate Status:</span><span class="font-extrabold text-navy-900">Contact for current rates</span></div>
+                <div class="flex justify-between text-sm"><span class="text-slate-500">Processing:</span><span class="font-bold text-emerald-600">Fast Processing</span></div>
+            </div>
+            <button id="visaWhatsAppBtn" class="w-full py-3.5 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-md transition">
+                <i class="fa-brands fa-whatsapp text-lg"></i><span>Chat on WhatsApp (03469338630)</span>
+            </button>
+        </div>
+    </div>
+
+    <div id="b2bModal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+            <button onclick="closeModal('b2bModal')" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-700"><i class="fa-solid fa-xmark"></i></button>
+            <div class="text-center mb-6">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl mb-3"><i class="fa-solid fa-user-shield"></i></div>
+                <h3 class="font-heading text-2xl font-extrabold text-navy-900">Al Saudia Travel B2B Login</h3>
+                <p class="text-xs text-slate-500 mt-1">Sub-Agent Ticketing &amp; Umrah Group Inventory Login</p>
+            </div>
+            <form onsubmit="handleB2BLogin(event)" class="space-y-4">
+                <input type="text" required placeholder="Agency Code" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm">
+                <input type="text" required placeholder="Username / Email" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm">
+                <input type="password" required placeholder="Password" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm">
+                <div id="b2bAlert" class="hidden text-xs font-semibold text-burgundy-600 bg-burgundy-50 p-3 rounded-xl"></div>
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm shadow-md transition">Sign In</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        const AGENCY_WHATSAPP = "923469338630";
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (typeof AOS !== 'undefined') {
+                AOS.init({ once: true, offset: 60, duration: 750, easing: 'ease-out-cubic' });
+            }
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 3);
+            const dStr = tomorrow.toISOString().split('T')[0];
+            document.getElementById('departDate').value = dStr;
+            document.getElementById('pDepartDate').value = dStr;
+
+            const returnDay = new Date();
+            returnDay.setDate(returnDay.getDate() + 17);
+            const rStr = returnDay.toISOString().split('T')[0];
+            document.getElementById('returnDate').value = rStr;
+            document.getElementById('pReturnDate').value = rStr;
+
+            renderHotels('makkah');
+            calculatePortalQuote();
+            initCounters();
+        });
+
+        function openWhatsApp(message) {
+            window.open(`https://wa.me/${AGENCY_WHATSAPP}?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        function openModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function openUmrahPortal(tabName) {
+            document.getElementById('mainSiteContent').classList.add('hidden');
+            document.getElementById('umrahPortalSection').classList.remove('hidden');
+            switchPortalTab(tabName || 'quotation');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showMainSite() {
+            document.getElementById('umrahPortalSection').classList.add('hidden');
+            document.getElementById('mainSiteContent').classList.remove('hidden');
+        }
+
+        function switchPortalTab(tabName) {
+            const views = {
+                quotation: document.getElementById('portalViewQuotation'),
+                packages: document.getElementById('portalViewPackages'),
+                group: document.getElementById('portalViewGroup'),
+            };
+            const tabs = {
+                quotation: document.getElementById('portalTabQuotation'),
+                packages: document.getElementById('portalTabPackages'),
+                group: document.getElementById('portalTabGroup'),
+            };
+            Object.keys(views).forEach(k => {
+                views[k].classList.add('hidden');
+                tabs[k].className = "py-4 px-5 font-heading font-extrabold text-sm sm:text-base text-slate-700 hover:bg-slate-50 flex items-center justify-center gap-2 transition border-b sm:border-b-0 " + (k !== 'group' ? "sm:border-r border-slate-200" : "");
+            });
+            views[tabName].classList.remove('hidden');
+            tabs[tabName].className = "portal-tab-active py-4 px-5 font-heading font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 transition border-b sm:border-b-0 " + (tabName !== 'group' ? "sm:border-r border-slate-200" : "");
+        }
+
+        function setPortalPreset(m, md) {
+            document.getElementById('pMakkahNights').value = m;
+            document.getElementById('pMadinahNights').value = md;
+            calculatePortalQuote();
+        }
+
+        function calculatePortalQuote() {
+            const m = parseInt(document.getElementById('pMakkahNights').value) || 0;
+            const md = parseInt(document.getElementById('pMadinahNights').value) || 0;
+            const sharing = document.getElementById('pSharing').value;
+            const pax = parseInt(document.getElementById('pTravellers').value) || 1;
+            const mHotel = document.getElementById('pMakkahHotel').value;
+            const mdHotel = document.getElementById('pMadinahHotel').value;
+
+            const baseVisaTransport = 44656;
+            const ratePerNight = sharing === 'double' ? 4200 : (sharing === 'triple' ? 3200 : 2500);
+            const perPerson = baseVisaTransport + ((m + md) * ratePerNight);
+            const total = perPerson * pax;
+            const sharingLabel = sharing === 'double' ? '2 people sharing a Double room' : (sharing === 'triple' ? '3 people sharing a Triple room' : '4 people sharing a Quad room');
+
+            document.getElementById('pTripSub').innerText = `${m + md} nights, ${sharingLabel}`;
+            document.getElementById('pPerPerson').innerText = `PKR ${perPerson.toLocaleString()}`;
+            document.getElementById('pTotalGroup').innerText = `Group Total (${pax} Pax): PKR ${total.toLocaleString()} · ${mHotel} & ${mdHotel}`;
+        }
+
+        function sendPortalQuoteWhatsApp() {
+            const m = document.getElementById('pMakkahNights').value;
+            const md = document.getElementById('pMadinahNights').value;
+            const mHotel = document.getElementById('pMakkahHotel').value;
+            const mdHotel = document.getElementById('pMadinahHotel').value;
+            const sharing = document.getElementById('pSharing').selectedOptions[0].text;
+            const pax = document.getElementById('pTravellers').value;
+            const perPerson = document.getElementById('pPerPerson').innerText;
+            const msg = `Assalam-o-Alaikum Al Saudia Travel! Mujhe Umrah Quotation chahiye:\n• Makkah: ${m} Nights (${mHotel})\n• Madinah: ${md} Nights (${mdHotel})\n• Room: ${sharing}\n• Travellers: ${pax}\n• Per Person: ${perPerson}`;
+            openWhatsApp(msg);
+        }
+
+        function filterGroupRoutes(route, btn) {
+            document.querySelectorAll('.route-pill').forEach(p => {
+                p.className = "route-pill bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold px-4 py-2 rounded-full";
+            });
+            btn.className = "route-pill bg-slate-900 text-white text-xs font-bold px-4 py-2 rounded-full";
+            document.querySelectorAll('.group-ticket-card').forEach(card => {
+                card.classList.toggle('hidden', !(route === 'all' || card.getAttribute('data-route') === route));
+            });
+        }
+
+        function initCounters() {
+            const counters = document.querySelectorAll('.counter');
+            let started = false;
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting && !started) {
+                    started = true;
+                    counters.forEach(counter => {
+                        const target = +counter.getAttribute('data-target');
+                        const step = Math.max(1, Math.ceil(target / 60));
+                        let current = 0;
+                        const timer = setInterval(() => {
+                            current += step;
+                            if (current >= target) { counter.innerText = target.toLocaleString(); clearInterval(timer); }
+                            else { counter.innerText = current.toLocaleString(); }
+                        }, 25);
+                    });
+                }
+            }, { threshold: 0.3 });
+            const statsEl = document.getElementById('stats-section');
+            if (statsEl) observer.observe(statsEl);
+        }
+
+        function setTripType(type, btn) {
+            document.querySelectorAll('.trip-tab').forEach(tab => { tab.classList.remove('tab-active'); tab.classList.add('text-slate-700'); });
+            btn.classList.add('tab-active'); btn.classList.remove('text-slate-700');
+            const returnCol = document.getElementById('returnCol');
+            const departCol = document.getElementById('departCol');
+            const passengerCol = document.getElementById('passengerCol');
+            if (type === 'roundtrip') {
+                returnCol.classList.remove('hidden');
+                departCol.classList.replace('lg:col-span-3', 'lg:col-span-2');
+                passengerCol.classList.replace('lg:col-span-3', 'lg:col-span-2');
+            } else {
+                returnCol.classList.add('hidden');
+                departCol.classList.replace('lg:col-span-2', 'lg:col-span-3');
+                passengerCol.classList.replace('lg:col-span-2', 'lg:col-span-3');
+            }
+        }
+
+        function swapCities() {
+            const fromInput = document.getElementById('fromCity');
+            const toInput = document.getElementById('toCity');
+            const temp = fromInput.value; fromInput.value = toInput.value; toInput.value = temp;
+        }
+
+        function quickAirlineSearch(destination) {
+            document.getElementById('toCity').value = destination;
+            document.getElementById('search-widget').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function handleFlightSearch(e) {
+            e.preventDefault();
+            const from = document.getElementById('fromCity').value;
+            const to = document.getElementById('toCity').value;
+            const date = document.getElementById('departDate').value;
+            const pax = document.getElementById('passengersSelect').value;
+            document.getElementById('flightSearchSummary').innerText = `${from} → ${to}`;
+            document.getElementById('flightSearchMeta').innerText = `Departure: ${date} • ${pax}`;
+            const sampleFlights = [
+                { airline: 'Saudia (SV)', badge: 'DIRECT', time: '03:15 AM → 06:45 AM', duration: '5h 30m', price: 'From PKR 95,000', bag: '46 KG + 5L Zamzam' },
+                { airline: 'Riyadh Air (RX)', badge: 'NEW LAUNCH', time: '08:00 PM → 11:40 PM', duration: '4h 50m', price: 'From PKR 88,000', bag: '40 KG Checked' },
+                { airline: 'Emirates (EK)', badge: 'WORLDWIDE', time: '04:10 AM → 11:30 AM', duration: '3h 15m', price: 'From PKR 62,000', bag: '35 KG Checked' },
+                { airline: 'PIA (PK)', badge: 'PSA OFFICIAL', time: '02:00 AM → 05:30 AM', duration: '5h 30m', price: 'From PKR 109,500', bag: '40 KG + 5L Zamzam' }
+            ];
+            document.getElementById('flightResultsList').innerHTML = sampleFlights.map(f => `
+                <div class="border border-slate-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-burgundy-500 transition">
+                    <div>
+                        <div class="flex items-center gap-2"><span class="font-heading font-extrabold text-navy-900 text-base">${f.airline}</span><span class="text-[10px] font-extrabold bg-gold-100 text-navy-900 px-2.5 py-0.5 rounded-full">${f.badge}</span></div>
+                        <p class="text-sm font-bold text-slate-700 mt-1">${f.time} <span class="text-xs font-normal text-slate-500">(${f.duration})</span></p>
+                        <p class="text-xs text-emerald-600 font-semibold mt-1">${f.bag}</p>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end justify-between">
+                        <span class="font-heading text-xl font-extrabold text-burgundy-600">${f.price}</span>
+                        <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe yeh flight book karni hai: ${f.airline} | ${from} to ${to} | Date: ${date} | ${pax} | ${f.price}')" class="mt-2 bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-bold px-4 py-2.5 rounded-xl flex items-center gap-1.5 shadow-sm">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp 03469338630
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            openModal('flightResultsModal');
+        }
+
+        const hotelsData = {
+            makkah: [
+                { name: 'Fairmont Makkah Clock Royal Tower', stars: 5, dist: 'Facing Haram · 0 m', area: 'Clock Tower', img: 'https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Swissôtel Al Maqam Makkah', stars: 5, dist: 'Haram Piazza · 50 m', area: 'Abraj Al Bait', img: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Pullman ZamZam Makkah', stars: 5, dist: 'Clock Tower · 100 m', area: 'King Abdulaziz Gate', img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Conrad Makkah', stars: 5, dist: 'Jabal Omar · 250 m', area: 'Jabal Omar', img: 'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Hilton Suites Makkah', stars: 5, dist: 'Haram View · 200 m', area: 'Jabal Omar', img: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Hyatt Regency Makkah', stars: 5, dist: 'Jabal Omar · 300 m', area: 'Jabal Omar', img: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Mövenpick Hotel & Residence Hajar', stars: 5, dist: 'Haram · 150 m', area: 'Abraj Al Bait', img: 'https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Jabal Omar Marriott Makkah', stars: 5, dist: 'Jabal Omar · 350 m', area: 'Jabal Omar', img: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Anjum Hotel Makkah', stars: 5, dist: 'Aziziyah · 900 m', area: 'Makkah', img: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Address Jabal Omar Makkah', stars: 5, dist: 'Jabal Omar · 280 m', area: 'Jabal Omar', img: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=700&q=80' }
+            ],
+            madinah: [
+                { name: 'Anwar Al Madinah Mövenpick', stars: 5, dist: 'Facing Masjid Nabawi · 50 m', area: 'Northern Central Area', img: 'https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Pullman ZamZam Madina', stars: 5, dist: 'Central Area · 100 m', area: 'Central Area', img: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Dar Al Taqwa Hotel', stars: 5, dist: 'Haram Plaza · 80 m', area: 'Haram Plaza', img: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=80' },
+                { name: 'The Oberoi Madina', stars: 5, dist: 'Facing Haram · 30 m', area: 'Central Zone', img: 'https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Shaza Al Madina', stars: 5, dist: 'Central Zone · 120 m', area: 'Central Zone', img: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Hilton Madinah', stars: 5, dist: 'Central Area · 200 m', area: 'Central Area', img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Crowne Plaza Madinah', stars: 5, dist: 'Haram · 150 m', area: 'Madinah', img: 'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Frontel Al Harithia', stars: 5, dist: 'Central Area · 220 m', area: 'Central Area', img: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Dallah Taibah Hotel', stars: 5, dist: 'Facing Haram · 60 m', area: 'Central Area', img: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=700&q=80' },
+                { name: 'Millennium Al Aqeeq Madinah', stars: 5, dist: 'Knowledge Rd · 1.2 km', area: 'Knowledge Rd', img: 'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=700&q=80' }
+            ]
+        };
+
+        function switchHotelCity(city) {
+            const btnMakkah = document.getElementById('tabMakkah');
+            const btnMadinah = document.getElementById('tabMadinah');
+            if (city === 'makkah') {
+                btnMakkah.className = "px-6 py-2.5 rounded-full text-sm font-bold bg-navy-900 text-white shadow-sm transition";
+                btnMadinah.className = "px-6 py-2.5 rounded-full text-sm font-bold text-slate-700 hover:text-navy-900 transition";
+            } else {
+                btnMadinah.className = "px-6 py-2.5 rounded-full text-sm font-bold bg-navy-900 text-white shadow-sm transition";
+                btnMakkah.className = "px-6 py-2.5 rounded-full text-sm font-bold text-slate-700 hover:text-navy-900 transition";
+            }
+            renderHotels(city);
+        }
+
+        function renderHotels(city) {
+            const grid = document.getElementById('hotelsGrid');
+            grid.innerHTML = hotelsData[city].map(h => `
+                <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200/80 shadow-card-soft hover:shadow-rose-glow transition group flex flex-col">
+                    <div class="h-44 relative overflow-hidden">
+                        <img src="${h.img}" onerror="this.src='https://placehold.co/700x450/0F1C4D/D4AF37?text=${encodeURIComponent(h.name)}'" alt="${h.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 left-3 bg-navy-950/85 backdrop-blur-md text-gold-400 text-[10px] font-extrabold px-3 py-1 rounded-full">10 FEATURED</span>
+                        <span class="absolute bottom-3 right-3 bg-white/95 backdrop-blur-md text-navy-900 text-xs font-extrabold px-3 py-1 rounded-full shadow-sm">${h.dist}</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="text-gold-500 text-xs mb-1">${'★'.repeat(h.stars)}</div>
+                            <h3 class="font-heading font-bold text-navy-900 text-base leading-snug">${h.name}</h3>
+                            <p class="text-xs text-slate-500 mt-1">${h.area}</p>
+                        </div>
+                        <button onclick="openWhatsApp('Assalam-o-Alaikum Al Saudia Travel! Mujhe ${h.name} (${h.dist}) ke room rates aur Umrah package ki details chahiye.')" class="mt-4 w-full py-2.5 rounded-xl bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-200 font-bold text-xs transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-[#25D366] text-sm"></i><span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openVisaModal(title, desc) {
+            document.getElementById('visaModalTitle').innerText = title;
+            document.getElementById('visaModalDesc').innerText = desc;
+            document.getElementById('visaWhatsAppBtn').onclick = () => {
+                openWhatsApp(`Assalam-o-Alaikum Al Saudia Travel! Mujhe ${title} (${desc}) ki maloomat chahiye.`);
+            };
+            openModal('visaRateModal');
+        }
+
+        function handleB2BLogin(e) {
+            e.preventDefault();
+            const alertBox = document.getElementById('b2bAlert');
+            alertBox.classList.remove('hidden');
+            alertBox.innerText = "Sub-agent credentials check ho rahe hain. For instant activation, message on WhatsApp: 03469338630.";
+        }
+    </script>
+</body>
+</html>
+
